@@ -1,0 +1,540 @@
+{
+ "batch": "g5-1-2-starmine",
+ "batches": [
+  "g5-1-2-starmine"
+ ],
+ "generated_at": "2026-08-17T13:27:49+00:00",
+ "style_anchors": [
+  "B1_pixel_keyvisual.png",
+  "B2_pixel_lineup.png"
+ ],
+ "palette_size": 48,
+ "assets": [
+  {
+   "id": "hero_idle",
+   "file": "hero_idle_strip.png",
+   "kind": "strip",
+   "native": 64,
+   "frames": 2,
+   "frame_w": 39,
+   "frame_h": 68,
+   "baseline_y": 66,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "pebbling_walk",
+   "file": "pebbling_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 42,
+   "baseline_y": 40,
+   "attempts": 3,
+   "qa": "pass"
+  },
+  {
+   "id": "lanternmoth_walk",
+   "file": "lanternmoth_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 38,
+   "baseline_y": 36,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "cartrat_walk",
+   "file": "cartrat_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 51,
+   "frame_h": 31,
+   "baseline_y": 29,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "pickgoblin_walk",
+   "file": "pickgoblin_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 50,
+   "baseline_y": 48,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "drilldrone_walk",
+   "file": "drilldrone_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 51,
+   "frame_h": 30,
+   "baseline_y": 28,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "dustwraith_walk",
+   "file": "dustwraith_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 46,
+   "baseline_y": 44,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "ironbeetle_walk",
+   "file": "ironbeetle_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 27,
+   "baseline_y": 25,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "veinserpent_walk",
+   "file": "veinserpent_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 36,
+   "baseline_y": 34,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "hero_walk",
+   "file": "hero_walk_strip.png",
+   "kind": "strip",
+   "native": 64,
+   "frames": 6,
+   "frame_w": 40,
+   "frame_h": 68,
+   "baseline_y": 66,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "hero_death",
+   "file": "hero_death_strip.png",
+   "kind": "strip",
+   "native": 64,
+   "frames": 4,
+   "frame_w": 56,
+   "frame_h": 68,
+   "baseline_y": 66,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "hero_hurt",
+   "group": "hero_hurt",
+   "file": "hero_hurt.png",
+   "kind": "single",
+   "native": 64,
+   "frames": 1,
+   "frame_w": 43,
+   "frame_h": 68,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "ground_tile",
+   "file": "ground_tile.png",
+   "kind": "image",
+   "native": 512,
+   "frames": 1,
+   "frame_w": 512,
+   "frame_h": 512,
+   "qa_skip": [
+    "density",
+    "outline"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_ore_vein",
+   "group": "deco_ore_vein",
+   "file": "deco_ore_vein.png",
+   "kind": "single",
+   "native": 56,
+   "frames": 1,
+   "frame_w": 60,
+   "frame_h": 53,
+   "attempts": 3,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_mine_cart",
+   "group": "deco_mine_cart",
+   "file": "deco_mine_cart.png",
+   "kind": "single",
+   "native": 56,
+   "frames": 1,
+   "frame_w": 60,
+   "frame_h": 53,
+   "attempts": 3,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_pit_prop",
+   "group": "deco_pit_prop",
+   "file": "deco_pit_prop.png",
+   "kind": "single",
+   "native": 52,
+   "frames": 1,
+   "frame_w": 35,
+   "frame_h": 56,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_lantern_post",
+   "group": "deco_lantern_post",
+   "file": "deco_lantern_post.png",
+   "kind": "single",
+   "native": 48,
+   "frames": 1,
+   "frame_w": 30,
+   "frame_h": 52,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_rubble_pile",
+   "group": "deco_rubble_pile",
+   "file": "deco_rubble_pile.png",
+   "kind": "single",
+   "native": 48,
+   "frames": 1,
+   "frame_w": 52,
+   "frame_h": 28,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_rail_track",
+   "group": "deco_rail_track",
+   "file": "deco_rail_track.png",
+   "kind": "single",
+   "native": 44,
+   "frames": 1,
+   "frame_w": 48,
+   "frame_h": 32,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_powder_keg",
+   "group": "deco_powder_keg",
+   "file": "deco_powder_keg.png",
+   "kind": "single",
+   "native": 40,
+   "frames": 1,
+   "frame_w": 31,
+   "frame_h": 44,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "keyart_home",
+   "file": "keyart_home.png",
+   "kind": "image",
+   "native": 1672,
+   "frames": 1,
+   "frame_w": 1672,
+   "frame_h": 941,
+   "qa_skip": [
+    "density",
+    "palette",
+    "outline",
+    "transparency",
+    "alignment"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "oreslug_walk",
+   "file": "oreslug_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 35,
+   "baseline_y": 33,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 2,
+   "qa": "pass"
+  },
+  {
+   "id": "prismguard_walk",
+   "file": "prismguard_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 43,
+   "frame_h": 52,
+   "baseline_y": 50,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_geodetitan_idle",
+   "group": "boss_geodetitan",
+   "file": "boss_geodetitan_idle_strip.png",
+   "kind": "strip",
+   "native": 90,
+   "frames": 2,
+   "frame_w": 78,
+   "frame_h": 94,
+   "baseline_y": 92,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_geodetitan_walk",
+   "group": "boss_geodetitan",
+   "file": "boss_geodetitan_walk_strip.png",
+   "kind": "strip",
+   "native": 88,
+   "frames": 2,
+   "frame_w": 81,
+   "frame_h": 92,
+   "baseline_y": 90,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_geodetitan_telegraph",
+   "group": "boss_geodetitan",
+   "file": "boss_geodetitan_telegraph.png",
+   "kind": "single",
+   "native": 96,
+   "frames": 1,
+   "frame_w": 78,
+   "frame_h": 100,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_minecart_idle",
+   "group": "boss_minecart",
+   "file": "boss_minecart_idle_strip.png",
+   "kind": "strip",
+   "native": 88,
+   "frames": 2,
+   "frame_w": 73,
+   "frame_h": 92,
+   "baseline_y": 90,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_minecart_walk",
+   "group": "boss_minecart",
+   "file": "boss_minecart_walk_strip.png",
+   "kind": "strip",
+   "native": 78,
+   "frames": 2,
+   "frame_w": 80,
+   "frame_h": 82,
+   "baseline_y": 80,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_minecart_telegraph",
+   "group": "boss_minecart",
+   "file": "boss_minecart_telegraph.png",
+   "kind": "single",
+   "native": 96,
+   "frames": 1,
+   "frame_w": 78,
+   "frame_h": 100,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_lodewyrm_idle",
+   "group": "boss_lodewyrm",
+   "file": "boss_lodewyrm_idle_strip.png",
+   "kind": "strip",
+   "native": 96,
+   "frames": 2,
+   "frame_w": 62,
+   "frame_h": 100,
+   "baseline_y": 98,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_lodewyrm_walk",
+   "group": "boss_lodewyrm",
+   "file": "boss_lodewyrm_walk_strip.png",
+   "kind": "strip",
+   "native": 93,
+   "frames": 2,
+   "frame_w": 65,
+   "frame_h": 97,
+   "baseline_y": 95,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_lodewyrm_telegraph",
+   "group": "boss_lodewyrm",
+   "file": "boss_lodewyrm_telegraph.png",
+   "kind": "single",
+   "native": 89,
+   "frames": 1,
+   "frame_w": 67,
+   "frame_h": 93,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_prismking_idle",
+   "group": "boss_prismking",
+   "file": "boss_prismking_idle_strip.png",
+   "kind": "strip",
+   "native": 80,
+   "frames": 2,
+   "frame_w": 57,
+   "frame_h": 84,
+   "baseline_y": 82,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 2,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_prismking_walk",
+   "group": "boss_prismking",
+   "file": "boss_prismking_walk_strip.png",
+   "kind": "strip",
+   "native": 77,
+   "frames": 2,
+   "frame_w": 57,
+   "frame_h": 81,
+   "baseline_y": 79,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 2,
+   "qa": "pass"
+  },
+  {
+   "id": "boss_prismking_telegraph",
+   "group": "boss_prismking",
+   "file": "boss_prismking_telegraph.png",
+   "kind": "single",
+   "native": 96,
+   "frames": 1,
+   "frame_w": 63,
+   "frame_h": 100,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 2,
+   "qa": "pass"
+  },
+  {
+   "id": "sparkbat_walk",
+   "file": "sparkbat_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 28,
+   "baseline_y": 26,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "crystalshard_walk",
+   "file": "crystalshard_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 44,
+   "baseline_y": 42,
+   "qa_skip": [
+    "transparency"
+   ],
+   "attempts": 3,
+   "qa": "pass"
+  },
+  {
+   "id": "mechanic_band",
+   "group": "mechanic_band",
+   "file": "mechanic_band.png",
+   "kind": "single",
+   "native": 128,
+   "frames": 1,
+   "frame_w": 132,
+   "frame_h": 50,
+   "qa_skip": [
+    "density",
+    "outline",
+    "transparency"
+   ],
+   "attempts": 1,
+   "qa": "pass"
+  }
+ ]
+}
