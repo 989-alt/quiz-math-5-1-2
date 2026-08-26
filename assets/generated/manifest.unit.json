@@ -3,7 +3,7 @@
  "batches": [
   "g5-1-2-starmine"
  ],
- "generated_at": "2026-08-17T13:27:49+00:00",
+ "generated_at": "2026-08-26T11:52:45+00:00",
  "style_anchors": [
   "B1_pixel_keyvisual.png",
   "B2_pixel_lineup.png"
@@ -103,18 +103,6 @@
    "frame_w": 52,
    "frame_h": 27,
    "baseline_y": 25,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "veinserpent_walk",
-   "file": "veinserpent_walk_strip.png",
-   "kind": "strip",
-   "native": 48,
-   "frames": 2,
-   "frame_w": 52,
-   "frame_h": 36,
-   "baseline_y": 34,
    "attempts": 1,
    "qa": "pass"
   },
@@ -433,6 +421,18 @@
     "transparency"
    ],
    "attempts": 3,
+   "qa": "pass"
+  },
+  {
+   "id": "veinserpent_walk",
+   "file": "veinserpent_walk_strip.png",
+   "kind": "strip",
+   "native": 48,
+   "frames": 2,
+   "frame_w": 52,
+   "frame_h": 30,
+   "baseline_y": 28,
+   "attempts": 1,
    "qa": "pass"
   }
  ]
